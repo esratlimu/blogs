@@ -8,7 +8,7 @@
 {% for post in featured_posts %}
 {% if forloop.first %}
 <div class="jumbotron text-white"
-     style="background-image: url({{ post.featured_image.url }});">
+     style="background-image: url({{post.featured_image.url }});">
 
   <div class="content col-md-8">
     <h1>{{ post.title }}</h1>
